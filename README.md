@@ -5,4 +5,3 @@ Social App - Comments & Replies, Notifications, Update Post, Like Pipeline React
 ## Postman Documentation
 
 https://documenter.getpostman.com/view/60655926/2sBYPwXXLZ
-"# BEAJS17" 
